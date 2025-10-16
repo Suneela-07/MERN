@@ -1,0 +1,19 @@
+<html>
+<head>
+  <script>
+    function Fibonacci() {
+      var n = parseInt(window.prompt("Enter a number"));
+      let t1 = 0, t2 = 1, nextTerm;
+
+      for (let i = 1; i <= n; i++) {
+        document.write(t1 + " ");
+        nextTerm = t1 + t2;
+        t1 = t2;
+        t2 = nextTerm;
+      }
+    }
+  </script>
+</head>
+<body onload="Fibonacci()">
+</body>
+</html>

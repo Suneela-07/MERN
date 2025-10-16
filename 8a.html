@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <script>
+    let a = parseInt(prompt("Enter first number:"));
+    let b = parseInt(prompt("Enter second number:"));
+    let c = parseInt(prompt("Enter third number:"));
+    let output = "";
+    if (a == b == c) {
+      output = "EQUAL NUMBERS";
+    } else {
+      let largest = a;
+      if (b > largest) largest = b;
+      if (c > largest) largest = c;
+      output = largest + " LARGER NUMBER";
+    }
+    document.write("<h2>" + output + "</h2>");
+  </script>
+</body>
+</html>
+     

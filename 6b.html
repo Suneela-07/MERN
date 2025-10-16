@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+        input {
+            padding: 10px;
+            margin: 5px;
+            width: 200px;
+        }
+        button {
+            padding: 10px 20px;
+        }
+        #message {
+            margin-top: 20px;
+            font-weight: bold;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Login Page</h2>
+
+    <input type="text" id="username" placeholder="Username"><br>
+    <input type="password" id="password" placeholder="Password"><br>
+    <button onclick="login()">Login</button>
+
+    <div id="message"></div>
+
+    <script>
+        function login() {
+            // Get values from inputs
+            var username = document.getElementById("username").value;
+            var password = document.getElementById("password").value;
+
+            // Check if both are "Aditya"
+            if (username === "Aditya" && password === "Aditya") {
+                document.getElementById("message").textContent = "Welcome to Aditya University";
+                document.getElementById("message").style.color = "green";
+            } else {
+                document.getElementById("message").textContent = "Incorrect username and password";
+                document.getElementById("message").style.color = "red";
+            }
+        }
+    </script>
+
+</body>
+</html>

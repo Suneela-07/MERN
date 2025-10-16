@@ -1,0 +1,52 @@
+<html>
+<body>
+<script>
+    var s = [5, 10, 15, 20, 25, 30];
+    document.write(s + "<br>");          
+    
+    s.push(25);
+    document.write(s + "<br>");        
+    
+    s.pop();
+    document.write(s + "<br>");        
+    
+    s.unshift(20);
+    document.write(s + "<br>");        
+    
+    s.shift();
+    document.write(s + "<br>");          
+    
+    s.splice(1, 2);
+    document.write(s + "<br>");          
+    
+    s.reverse();
+    document.write(s + "<br>");          
+    
+    s.sort((a, b) => a - b);
+    document.write(s + "<br>");          
+    
+    let joined = s.join('-');
+    document.write(joined + "<br>");     
+    
+    let newArr = s.concat([35, 40]);
+    document.write(newArr + "<br>");    
+    
+    
+    document.write( + s.indexOf(20) + "<br>");
+    
+    document.write(s.includes(15) + "<br>");
+    
+    
+    let found = s.find(x => x > 20);
+    document.write( found + "<br>");
+
+    let filtered = s.filter(x => x < 20);
+    document.write( filtered + "<br>");
+
+    let mapped = s.map(x => x * 2);
+    document.write( mapped + "<br>");
+
+</script>
+</body>
+</html>
+    

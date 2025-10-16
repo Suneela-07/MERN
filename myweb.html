@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Radiant Jewels Beauty</title>
+  <style>
+    body { margin:0; font-family:'Georgia', serif; background:#fdfaf8; color:#333; }
+    header {
+      display:flex; justify-content:space-between; align-items:center;
+      padding:20px 50px; background:#fff; position:sticky; top:0; z-index:10;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+    .logo { font-size:28px; font-weight:bold; color:#b9963b; }
+    nav a {
+      margin:0 15px; text-decoration:none; color:#555;
+      font-size:16px; position:relative;
+    }
+    nav a::after {
+      content:''; height:2px; width:0; background:#b9963b;
+      position:absolute; left:0; bottom:-5px; transition:width 0.3s;
+    }
+    nav a:hover::after { width:100%; }
+    .hero {
+      height:70vh; background:url('hero-beauty.jpg') center/cover no-repeat;
+      display:flex; align-items:center; justify-content:center;
+    }
+    .hero h1 {
+      background:rgba(255,255,255,0.85); padding:25px 35px;
+      font-size:36px; color:#b9963b; letter-spacing:1px;
+    }
+    .featured { padding:60px 50px; display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+      gap:40px;
+    }
+    .featured div {
+      text-align:center; background:#fff; padding:30px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.05); border-radius:8px;
+    }
+    .featured h2 { font-size:24px; margin-bottom:10px; color:#b9963b; }
+    .featured p { font-size:16px; color:#666; }
+    footer {
+      text-align:center; padding:30px; font-size:14px;
+      background:#fff; color:#999;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Radiant Jewels Beauty</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Collections</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Timeless elegance, handcrafted beauty</h1>
+  </section>
+
+  <section class="featured">
+    <div>
+      <h2>Gold Collection</h2>
+      <p>Explore radiant gold pieces—classic designs with a modern twist.</p>
+    </div>
+    <div>
+      <h2>Diamond Elegance</h2>
+      <p>Brilliant diamonds, ethically sourced and masterfully set for timeless sparkle.</p>
+    </div>
+    <div>
+      <h2>Custom Designs</h2>
+      <p>Bring your vision to life with bespoke jewelry tailored to your style.</p>
+    </div>
+  </section>
+
+  <footer>
+    Follow us on Instagram • Subscribe for exclusive offers<br>
+    © 2025 Radiant Jewels Beauty. All rights reserved.
+  </footer>
+</body>
+</html>
